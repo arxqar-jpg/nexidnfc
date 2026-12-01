@@ -59,8 +59,8 @@ export const siteConfig: SiteConfig = {
     kz: 'Астана, Қазақстан',
   },
   contacts: {
-    whatsappNumber: '',
-    displayPhone: '',
+    whatsappNumber: '77011074607',
+    displayPhone: '+7 701 107 46 07',
     email: '',
     instagramUrl: '',
     instagramHandle: '',
