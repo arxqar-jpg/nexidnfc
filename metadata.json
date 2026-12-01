@@ -1,0 +1,6 @@
+{
+  "name": "NEXID — Премиальные NFC-визитки и корпоративные подарки",
+  "description": "NEXID — премиальные физические NFC-визитки в подарочной коробке и корпоративные подарочные наборы для бизнеса в Астане и по всему Казахстану.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
